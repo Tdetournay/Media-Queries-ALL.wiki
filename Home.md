@@ -28,6 +28,11 @@ LIST OF THE MEDIA QUERIES :
                                 - IPHONE 6,6S,7,8
                                 - IPHONE 6+,7+,8+
                                 - IPHONE X
+                                - IPHONE 12 MINI
+                                - IPHONE 12, 12 PRO
+                                - IPHONE 11
+                                - IPHONE 12 Pro MAX 
+                                - IPHONE XS
                                }
 
 
@@ -35,7 +40,7 @@ LIST OF THE MEDIA QUERIES :
                                 - NEXUS 4
                                 - NEXUS 5
                                 - NEXUS 6, NEXUS 6P
-                              }
+                               }
 
 
               - WINDOWS:      {
